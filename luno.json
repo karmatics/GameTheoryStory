@@ -3,6 +3,7 @@
   "version": "1.1.0",
   "description": "Animated explainer: a prisoner's dilemma (dollar in the bucket) and how an escrow broker dissolves it. Scripted timeline, SVG stage, voiceover-ready captions.",
   "type": "luno-web-app",
+  "universalComments": true,
   "mainClass": "GameTheoryStory",
   "entrypoint": {
     "file": "js/GameTheoryStory.js",
@@ -18,17 +19,5 @@
   ],
   "styles": [
     "css/basicsWithDialogBox.css"
-  ],
-  "processedCountSinceCheckpoint": 0,
-  "pendingCheckpointDescription": "Clean working tree",
-  "changedMethods": {
-    "js/GameTheoryStory.js": "2026-10-31T05:28:42.229Z",
-    "luno.json": "2026-10-29T05:31:30.380Z",
-    "Luno/core/LunoServer.js": "2026-11-01T06:38:08.740Z",
-    "Luno/app/ClientApp.js": "2026-11-01T06:31:12.982Z",
-    "Luno/app/LunoDeployEngine.js": "2026-11-01T06:38:08.740Z",
-    "Luno/app/ClientAppUI.js": "2026-11-01T06:31:12.982Z",
-    "Luno/app/ClientAppPaster.js": "2026-11-01T06:38:08.740Z"
-  },
-  "lastCheckpointTime": "2026-11-08T03:37:15.609Z"
+  ]
 }
