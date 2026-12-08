@@ -1,7 +1,7 @@
 {
   "name": "GameTheoryStory",
-  "version": "1.1.0",
-  "description": "Animated explainer: a prisoner's dilemma (dollar in the bucket) and how an escrow broker dissolves it. Scripted timeline, SVG stage, voiceover-ready captions.",
+  "version": "1.3.0",
+  "description": "Animated explainer: a public goods dilemma (The Dollar in the Bucket) and how an assurance contract reshapes equilibrium. Includes Precision 10x7 Sprite Atlas Studio.",
   "type": "luno-web-app",
   "universalComments": true,
   "mainClass": "GameTheoryStory",
@@ -11,6 +11,8 @@
     "method": "run"
   },
   "main": [
+    "js/StoryArt.js",
+    "js/AssetAtlas.js",
     "js/GameTheoryStory.js"
   ],
   "library": [
